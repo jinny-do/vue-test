@@ -75,7 +75,7 @@ function resetPicsum() {
   </div>
 </template>
 
-<style>
+<style scoped>
 .container {
   padding: 20px;
   display: grid;
