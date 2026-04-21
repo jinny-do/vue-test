@@ -40,6 +40,9 @@ const resetPicsum = () => {
   authorHid.value = false;
 };
 
+//computed
+//어떤 값을 기반으로 결과를 계산해서 만들어주는 변수
+// 그 값이 바뀌면 자동으로 다시 계산됨
 const filteredList = computed(() => {
   if (!keyword.value.trim()) {
     return data.value; // 없으면 전체 출력
